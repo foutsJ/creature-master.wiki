@@ -9,7 +9,7 @@ There are currently three races to pick from in the demo:
 
 Each race has its own stat bonus and negative. The Cyclops has a +1 to Intelligence, and a -1 to Endurance due to bare skin. The Dragonoid has a +1 to Agility and -1 to Strength; changing the bonus to Endurance is tentative. The Bugbear has a +1 to Strength, but a -1 to Intelligence.
 
-There are no current design plans for the exact structure and shape of each creature, but it is assumed that each creature is bipedal.
+There are no current design plans for the exact structure and shape of each creature, but it is assumed that each creature is bipedal. It is assumed that each race is larger in stature than the average human.
 
 It's proposed that the Cyclops has the least natural armor, with the Bugbear having the best natural armor due to thick matted fur and great bulk.
 
