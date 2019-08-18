@@ -4,7 +4,7 @@ When not affecting gameplay and skills, the second class and instantiated object
 
 For example:
 
-## Initial Cyclops description with lower STR/END/AGL
+### Initial Cyclops description with lower STR/END/AGL
 `...hanging by the **average** sides of the Cyclope's **average** **untoned** frame are two **hairy** **untoned** arms, ended by large, **soft**, and **hairy** hands. **One scar** **runs** down the **forearm**, **darker** than the rest of the surrounding **skin**`.
 
 Each bolded word represents a descriptor generated after considering creature race, stats, and body aspects. Here are some body aspects that will change with player actions:
