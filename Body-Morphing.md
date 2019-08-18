@@ -1,3 +1,0 @@
-The goal of body morphing, programming wise, is to have a second class and respective instantiated object to describe the player's creature's physical makeup as it changes throughout the adventure. It is planned that stats will have a direct influence on creature physicality. Various body conditions, such as body weight or injuries, will have a lesser or temporary impact on stats while also affecting creature appearance.
-
-[TBC]
