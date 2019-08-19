@@ -6,7 +6,7 @@ For example:
 ### Initial Cyclops description with lower STR/END/AGL
 `...hanging by the **average** sides of the Cyclope's **average** **untoned** frame are two **hairy** **untoned** arms, ended by large, **soft**, and **hairy** hands. **One scar** **runs** down the **forearm**, **darker** than the rest of the surrounding **skin**`.
 
-Each bolded word represents a descriptor generated after considering creature race, stats, and body aspects. Here are some body aspects that will change with player actions:
+Each word surrounded by asterisks represents a descriptor generated after considering creature race, stats, and body aspects. Here are some body aspects that will change with player actions:
 
 ### Muscularity
 Bulk of your creature, and represents the portion of weight that's muscle. Higher strength levels lead to larger bulk. Will increase size of shoulders, arms, chest, legs, midsection. Affects your character's intimidation aspect.
