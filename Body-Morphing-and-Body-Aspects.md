@@ -9,4 +9,21 @@ For example:
 Each bolded word represents a descriptor generated after considering creature race, stats, and body aspects. Here are some body aspects that will change with player actions:
 
 ### Muscularity
-Bulk of your creature, and representative of muscle portion of weight. Higher strength levels lead to larger bulk. Will increase size of arms, chest, legs, and only minorly affect tone.
+Bulk of your creature, and represents the portion of weight that's muscle. Higher strength levels lead to larger bulk. Will increase size of shoulders, arms, chest, legs, midsection. Affects your character's intimidation aspect.
+
+### Tone
+Definition of muscle on your creature. Inversely proportionate to body fat. Affects your character's intimidation aspect, and size of arms, chest, legs. Increases as agility and endurance grow in levels. Proposed bonus if both AGL and END get maxed, extra definitions as creature would be in peak physical condition.
+
+### Body Fat
+Also contributes to the bulk of your creature, and represents the portion of weight that's fat. Inversely proportionate to tone. Excessively high levels of body fat incur negatives on endurance and agility. Body fat increases size of shoulders, arms, chest, legs, midsection. Affects your character's indimidation aspect.
+
+### Scars
+Primarily affects the intimidation aspect. Depending upon severity of wound and location of body, may become weak point of your character (attack bonus against creature). Fresh scars may also apply negatives to stats.
+
+### Natural Weapons
+Claws, teeth, and horns play a role in the intimidation aspect, outside of combat. They can grow huge, or get broken.
+
+### Intimidation Aspect
+Overall measure of how "scary" your creature is. The higher, the less enemies and other entities would want to approach you. Would draw the attention of tougher foes. The lower, the more common enemies and other entities feel comfortable with taking a chance against your creature. Tough foes mostly wouldn't see the point in engaging your creature. Hypothetically, with innovation and some creative thought, no actual changes to the body can change this aspect, and can help your creature get in or out of situations.
+
+Other body morphs and aspects may be introduced, and ones listed here may be tweaked.
